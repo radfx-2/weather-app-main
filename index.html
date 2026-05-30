@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">  
+  <title>Frontend Mentor | Weather app</title>
+  <link rel="stylesheet" href="./assets/css/styles.css">
+
+</head>
+<body>
+  <main>
+    <div class="container">
+
+      <!-- start header -->
+      <div class="header">
+          <div class="logo">
+            <img src="./assets/images/logo.svg" alt="logo">
+          </div>
+          <div class="units">
+            <button class="units-selected">
+              <img src="./assets/images/icon-units.svg" alt="units">
+              <span>Units</span>
+              <img src="./assets/images/icon-dropdown.svg" alt="dropdown">
+            </button>
+            <!-- Start dropdown menu -->
+            <div class="dropdown-menu">
+              <div class="section switchs">
+                  <button class="switch-btn">
+                    Switch to Imperial
+                  </button>
+              </div>  
+              <div class="section temperature" data-storgKey="temperature">
+                <p class="section-title">Temperature</p>
+                <button class="option active" data-value="celsius">
+                  <span>Celsius (°C)</span>
+                  <span class="check">✓</span>
+                </button>
+                <button class="option" data-value="fahrenheit">
+                  <span>Fahrenheit (°F)</span>
+                </button>
+              </div>
+
+              <div class="section windSpeed" data-storgKey="windSpeed" >
+                <p class="section-title">Wind Speed</p>
+                <button class="option active" data-value="km_h">
+                  <span>km/h</span>
+                  <span class="check">✓</span>
+                </button>
+                <button class="option" data-value="mph">
+                  <span>mph</span>
+                </button>
+              </div>
+
+              <div class="section precipitation" data-storgKey="precipitation">
+                <p class="section-title">Precipitation</p>
+                <button class="option active" data-value="Millimetres_mm">
+                  <span>Millimetres (mm)</span>
+                  <span class="check">✓</span>
+                </button>
+                <button class="option" data-value="Inches_in">
+                  <span>Inches (in)</span>
+                </button>
+              </div>
+            </div>
+            <!-- End dropdown menu -->
+          </div>
+      </div>
+      <!-- End Header -->
+
+      <!-- Start main section -->
+      <section class="main-section">
+        <!-- Start body section -->
+         <div class="body">
+          <div class="body-top">
+            <h1 class="title">How's the skylooking todya?</h1>
+            <div class="search-menu">
+              <div class="serch-input">
+                <img src="./assets/images/icon-search.svg" alt="">
+                <input type="text" name="search" id="search-input3" placeholder="Search for a place...">
+              </div>
+              <div class="search-dropdown">
+              </div>
+              <button class="search-btn">Search</button>
+            </div>
+          </div>
+
+          <!-- Start Show Weather Data -->
+           <div class="weathe-data">
+
+              <div class="left">
+                <div class="loding-overly dactive">
+                  <div class="loader">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </div>
+                  <p>Loading ...</p>
+                </div>
+                <div class="today-image-data">
+
+                    <div class="country-data">
+                      <div class="country-name">Berlin, Germany</div>
+                      <div class="date">Tuesday, Aug 5, 2025</div>
+                    </div>
+                    <div class="degree">
+                      <img src="./assets/images/icon-sunny.webp" alt="logo">
+                      <p>20°</p>
+                    </div>
+
+                </div>
+
+                <div class="wather-speed">
+                  <div class="watdata-box feels-like">
+                    <span>Feels Like</span>
+                    <span>64</span>
+                  </div>
+                  <div class="watdata-box humidity">
+                    <span>Humidity</span>
+                    <span>46%</span>
+                  </div>
+                  <div class="watdata-box wind">
+                    <span>Wind</span>
+                    <span>9 mph</span>
+                  </div>
+                  <div class="watdata-box preciptation">
+                    <span>Preciptation</span>
+                    <span>0 in</span>
+                  </div>
+                </div>
+
+                  <div class="week-wather">
+                    <p class="week-eather-title">Daily forecst</p>
+                    <div class="week-day-list">
+                      <div class="wdl-box">
+                          <p class="wdl-day">Tue</p>
+                          <img src="./assets/images/icon-storm.webp" alt="w-logo" class="wdl-w-logo">
+                          <div class="wdl-degree-detiles">
+                            <span class="wdl-d1">68</span>
+                            <span class="wdl-d2">57</span>
+                          </div>
+                      </div>
+                      <div class="wdl-box">
+                          <p class="wdl-day">Tue</p>
+                          <img src="./assets/images/icon-storm.webp" alt="w-logo" class="wdl-w-logo">
+                          <div class="wdl-degree-detiles">
+                            <span class="wdl-d1">68</span>
+                            <span class="wdl-d2">57</span>
+                          </div>
+                      </div>
+                      <div class="wdl-box">
+                          <p class="wdl-day">Tue</p>
+                          <img src="./assets/images/icon-fog.webp" alt="w-logo" class="wdl-w-logo">
+                          <div class="wdl-degree-detiles">
+                            <span class="wdl-d1">68</span>
+                            <span class="wdl-d2">57</span>
+                          </div>
+                      </div>
+                      <div class="wdl-box">
+                          <p class="wdl-day">Tue</p>
+                          <img src="./assets/images/icon-snow.webp" alt="w-logo" class="wdl-w-logo">
+                          <div class="wdl-degree-detiles">
+                            <span class="wdl-d1">68</span>
+                            <span class="wdl-d2">57</span>
+                          </div>
+                      </div>
+                      <div class="wdl-box">
+                          <p class="wdl-day">Tue</p>
+                          <img src="./assets/images/icon-storm.webp" alt="w-logo" class="wdl-w-logo">
+                          <div class="wdl-degree-detiles">
+                            <span class="wdl-d1">68</span>
+                            <span class="wdl-d2">57</span>
+                          </div>
+                      </div>
+                      <div class="wdl-box">
+                          <p class="wdl-day">Tue</p>
+                          <img src="./assets/images/icon-snow.webp" alt="w-logo" class="wdl-w-logo">
+                          <div class="wdl-degree-detiles">
+                            <span class="wdl-d1">68</span>
+                            <span class="wdl-d2">57</span>
+                          </div>
+                      </div>
+                      <div class="wdl-box">
+                          <p class="wdl-day">Tue</p>
+                          <img src="./assets/images/icon-storm.webp" alt="w-logo" class="wdl-w-logo">
+                          <div class="wdl-degree-detiles">
+                            <span class="wdl-d1">68</span>
+                            <span class="wdl-d2">57</span>
+                          </div>
+                      </div>
+                    </div>
+                  </div>
+              </div>
+
+              <div class="right">
+                <div class="hourly-forc-menu">
+                  <div class="hourly-menu-header">
+                    <div class="hourly-menu-title">Hourly forecast</div>
+                    <div class="hourly-dropdown">
+
+                      <button class="days-dropdown">
+                        <span>Tuesday</span>
+                        <img src="./assets/images/icon-dropdown.svg" alt="dropdown">
+                      </button>
+
+                      <div class="hourly-dropdown-menu" data-storgkey="date_day">
+                        <button data-value="monday">Monday</button>
+                        <button data-value="tuesday">Tuesday</button>
+                        <button data-value="wednesday">Wednesday</button>
+                        <button data-value="thursday">Thursday</button>
+                        <button data-value="friday">Friday</button>
+                        <button data-value="saturday">Saturday</button>
+                        <button data-value="sunday">Sunday</button>
+                      </div>
+                    </div>
+                    
+                  </div>
+                  <div class="wather-status-list">
+                    <div class="box">
+                      <div>
+                        <img src="./assets/images/icon-snow.webp" alt="snow" class="wather-satatus-logo">
+                        <p class="time">3 PM</p>
+                      </div>
+                      <div class="degree">68°</div>
+                    </div>
+                    <div class="box">
+                      <div>
+                        <img src="./assets/images/icon-snow.webp" alt="snow" class="wather-satatus-logo">
+                        <p class="time">3 PM</p>
+                      </div>
+                      <div class="degree">68°</div>
+                    </div>
+                    <div class="box">
+                      <div>
+                        <img src="./assets/images/icon-snow.webp" alt="snow" class="wather-satatus-logo">
+                        <p class="time">3 PM</p>
+                      </div>
+                      <div class="degree">68°</div>
+                    </div>
+                    <div class="box">
+                      <div>
+                        <img src="./assets/images/icon-snow.webp" alt="snow" class="wather-satatus-logo">
+                        <p class="time">3 PM</p>
+                      </div>
+                      <div class="degree">68°</div>
+                    </div>
+                    <div class="box">
+                      <div>
+                        <img src="./assets/images/icon-snow.webp" alt="snow" class="wather-satatus-logo">
+                        <p class="time">3 PM</p>
+                      </div>
+                      <div class="degree">68°</div>
+                    </div>
+                    <div class="box">
+                      <div>
+                        <img src="./assets/images/icon-snow.webp" alt="snow" class="wather-satatus-logo">
+                        <p class="time">3 PM</p>
+                      </div>
+                      <div class="degree">68°</div>
+                    </div>
+                    <div class="box">
+                      <div>
+                        <img src="./assets/images/icon-snow.webp" alt="snow" class="wather-satatus-logo">
+                        <p class="time">3 PM</p>
+                      </div>
+                      <div class="degree">68°</div>
+                    </div>
+
+                  </div> 
+
+                </div>
+
+              </div>
+
+
+           </div>
+          <!-- End Show Weather Data -->
+
+         </div>
+        <!-- End body section -->
+         
+      </section>
+      <!-- End main section -->
+
+      <!-- Start Api Error Section -->
+      <section  class="api_error dactive">
+          <div class="content">
+            <div class="image">
+              <img src="./assets/images/icon-error.svg" alt="logo">
+            </div>
+            <h2 class="error-title">Something went wrong</h2>
+            <p class="error-descrption">We couldn't connect to the server (API error). Please try again in a few momrnts</p>
+            <button class="retry">
+              <img src="./assets/images/icon-retry.svg" alt="retry">
+              <span>Retry</span>
+            </button>
+          </div>
+      </section>
+      <!-- End Api Error Section -->
+
+    </div>
+  </main>
+
+
+
+  <script src="./assets/js/eveint.js"></script>
+  <script src="./assets/js/utiles.js"></script>
+  <script src=""></script>
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>
